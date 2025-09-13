@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+    <color name="lavander">#8692f7</color>
+    <color name="primary">#6a7cff</color>
+    <color name="background">#f7f7fa</color>
+    <color name="card_background">#ffffff</color>
+    <color name="secondary_text">#9b9a9d</color>
+    <color name="doashboard_item_1">#2cc2ea</color>
+    <color name="doashboard_item_2">#4de9c9</color>
+    <color name="doashboard_item_3">#72a4ff</color>
+    <color name="doashboard_item_4">#8b72ff</color>
+</resources>

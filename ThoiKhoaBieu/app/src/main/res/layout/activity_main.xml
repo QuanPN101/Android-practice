@@ -1,0 +1,325 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:padding="10dp"
+    android:background="@drawable/custom_bgr">
+    <TableLayout
+        android:stretchColumns="*"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content">
+        <TextView
+            android:background="@drawable/custom_tieude"
+            android:textSize="25dp"
+            android:textStyle="bold"
+            android:text="Thời khóa biểu"
+            android:gravity="center" />
+            <TableRow android:padding="4dp">
+
+                <Button
+                    android:id="@+id/btn_func"
+                    android:layout_width="0dp"
+                    android:layout_height="40dp"
+                    android:layout_weight="0.5"
+                    android:background="@drawable/func"/>
+                <TextView
+                    android:layout_weight="1"
+                    android:layout_width="0dp"
+                    android:layout_height="40dp"
+                    android:textStyle="bold"
+                    android:background="@drawable/custom_day"
+                    android:text="Sáng"
+                    android:textSize="15dp"
+                    android:gravity="center"/>
+                <TextView
+                    android:layout_weight="1"
+                    android:layout_width="0dp"
+                    android:layout_height="match_parent"
+                    android:textStyle="bold"
+                    android:background="@drawable/custom_day"
+                    android:text="Chiều"
+                    android:textSize="15dp"
+                    android:gravity="center"/>
+                <TextView
+                    android:layout_weight="1"
+                    android:layout_width="0dp"
+                    android:layout_height="match_parent"
+                    android:textStyle="bold"
+                    android:background="@drawable/custom_day"
+                    android:text="Tối"
+                    android:textSize="15dp"
+                    android:gravity="center"/>
+            </TableRow>
+        <TableRow android:padding="4dp">
+
+            <TextView
+                android:layout_width="0dp"
+                android:layout_height="50dp"
+                android:layout_weight="0.5"
+                android:background="@drawable/custom_textview"
+                android:gravity="center"
+                android:text="T2"
+                android:textSize="15dp"
+                android:textStyle="bold" />
+
+            <EditText
+                android:id="@+id/edt_t2_s"
+                android:layout_width="0dp"
+                android:layout_height="match_parent"
+                android:layout_weight="1"
+                android:background="@drawable/custom_edt"
+                android:gravity="center"
+                android:textSize="13dp" />
+
+            <EditText
+                android:id="@+id/edt_t2_c"
+                android:layout_width="0dp"
+                android:layout_height="match_parent"
+                android:layout_weight="1"
+                android:background="@drawable/custom_edt"
+                android:gravity="center"
+                android:textSize="13dp" />
+
+            <EditText
+                android:id="@+id/edt_t2_t"
+                android:layout_width="0dp"
+                android:layout_height="match_parent"
+                android:layout_weight="1"
+                android:background="@drawable/custom_edt"
+                android:gravity="center"
+                android:textSize="13dp" />
+        </TableRow>
+        <TableRow android:padding="4dp">
+            <TextView
+                android:layout_weight="0.5"
+                android:layout_width="0dp"
+                android:layout_height="50dp"
+                android:background="@drawable/custom_textview"
+                android:text="T3"
+                android:textSize="15dp"
+                android:gravity="center"
+                android:textStyle="bold"/>
+
+            <EditText
+                android:id="@+id/edt_t3_s"
+                android:layout_width="0dp"
+                android:layout_height="match_parent"
+                android:layout_weight="1"
+                android:background="@drawable/custom_edt"
+                android:gravity="center"
+                android:textSize="13dp" />
+
+            <EditText
+                android:id="@+id/edt_t3_c"
+                android:layout_width="0dp"
+                android:layout_height="match_parent"
+                android:layout_weight="1"
+                android:background="@drawable/custom_edt"
+                android:gravity="center"
+                android:textSize="13dp" />
+
+            <EditText
+                android:id="@+id/edt_t3_t"
+                android:layout_width="0dp"
+                android:layout_height="match_parent"
+                android:layout_weight="1"
+                android:background="@drawable/custom_edt"
+                android:gravity="center"
+                android:textSize="13dp" />
+        </TableRow>
+        <TableRow android:padding="4dp">
+            <TextView
+                android:layout_weight="0.5"
+                android:layout_width="0dp"
+                android:layout_height="50dp"
+                android:background="@drawable/custom_textview"
+                android:text="T4"
+                android:textSize="15dp"
+                android:gravity="center"
+                android:textStyle="bold"/>
+
+            <EditText
+                android:id="@+id/edt_t4_s"
+                android:layout_width="0dp"
+                android:layout_height="match_parent"
+                android:layout_weight="1"
+                android:background="@drawable/custom_edt"
+                android:gravity="center"
+                android:textSize="13dp" />
+
+            <EditText
+                android:id="@+id/edt_t4_c"
+                android:layout_width="0dp"
+                android:layout_height="match_parent"
+                android:layout_weight="1"
+                android:background="@drawable/custom_edt"
+                android:gravity="center"
+                android:textSize="13dp" />
+
+            <EditText
+                android:id="@+id/edt_t4_t"
+                android:layout_width="0dp"
+                android:layout_height="match_parent"
+                android:layout_weight="1"
+                android:background="@drawable/custom_edt"
+                android:gravity="center"
+                android:textSize="13dp" />
+        </TableRow>
+        <TableRow android:padding="4dp">
+            <TextView
+                android:layout_weight="0.5"
+                android:layout_width="0dp"
+                android:layout_height="50dp"
+                android:background="@drawable/custom_textview"
+                android:text="T5"
+                android:textSize="15dp"
+                android:gravity="center"
+                android:textStyle="bold"/>
+
+            <EditText
+                android:id="@+id/edt_t5_s"
+                android:layout_width="0dp"
+                android:layout_height="match_parent"
+                android:layout_weight="1"
+                android:background="@drawable/custom_edt"
+                android:gravity="center"
+                android:textSize="13dp" />
+
+            <EditText
+                android:id="@+id/edt_t5_c"
+                android:layout_width="0dp"
+                android:layout_height="match_parent"
+                android:layout_weight="1"
+                android:background="@drawable/custom_edt"
+                android:gravity="center"
+                android:textSize="13dp" />
+
+            <EditText
+                android:id="@+id/edt_t5_t"
+                android:layout_width="0dp"
+                android:layout_height="match_parent"
+                android:layout_weight="1"
+                android:background="@drawable/custom_edt"
+                android:gravity="center"
+                android:textSize="13dp" />
+        </TableRow>
+        <TableRow android:padding="4dp">
+
+            <TextView
+                android:layout_width="0dp"
+                android:layout_height="50dp"
+                android:layout_weight="0.5"
+                android:background="@drawable/custom_textview"
+                android:gravity="center"
+                android:text="T6"
+                android:textSize="15dp"
+                android:textStyle="bold" />
+
+            <EditText
+                android:id="@+id/edt_t6_s"
+                android:layout_width="0dp"
+                android:layout_height="match_parent"
+                android:layout_weight="1"
+                android:background="@drawable/custom_edt"
+                android:gravity="center"
+                android:textSize="13dp" />
+
+            <EditText
+                android:id="@+id/edt_t6_c"
+                android:layout_width="0dp"
+                android:layout_height="match_parent"
+                android:layout_weight="1"
+                android:background="@drawable/custom_edt"
+                android:gravity="center"
+                android:textSize="13dp" />
+
+            <EditText
+                android:id="@+id/edt_t6_t"
+                android:layout_width="0dp"
+                android:layout_height="match_parent"
+                android:layout_weight="1"
+                android:background="@drawable/custom_edt"
+                android:gravity="center"
+                android:textSize="13dp" />
+        </TableRow>
+        <TableRow android:padding="4dp">
+            <TextView
+                android:layout_weight="0.5"
+                android:layout_width="0dp"
+                android:layout_height="50dp"
+                android:background="@drawable/custom_textview"
+                android:text="T7"
+                android:textSize="15dp"
+                android:gravity="center"
+                android:textStyle="bold"/>
+
+            <EditText
+                android:id="@+id/edt_t7_s"
+                android:layout_width="0dp"
+                android:layout_height="match_parent"
+                android:layout_weight="1"
+                android:background="@drawable/custom_edt"
+                android:gravity="center"
+                android:textSize="13dp" />
+
+            <EditText
+                android:id="@+id/edt_t7_c"
+                android:layout_width="0dp"
+                android:layout_height="match_parent"
+                android:layout_weight="1"
+                android:background="@drawable/custom_edt"
+                android:gravity="center"
+                android:textSize="13dp" />
+
+            <EditText
+                android:id="@+id/edt_t7_t"
+                android:layout_width="0dp"
+                android:layout_height="match_parent"
+                android:layout_weight="1"
+                android:background="@drawable/custom_edt"
+                android:gravity="center"
+                android:textSize="13dp" />
+        </TableRow>
+        <TableRow android:padding="4dp">
+            <TextView
+                android:layout_weight="0.5"
+                android:layout_width="0dp"
+                android:layout_height="50dp"
+                android:background="@drawable/custom_textview"
+                android:text="CN"
+                android:textSize="15dp"
+                android:gravity="center"
+                android:textStyle="bold"/>
+
+            <EditText
+                android:id="@+id/edt_cn_s"
+                android:layout_width="0dp"
+                android:layout_height="match_parent"
+                android:layout_weight="1"
+                android:background="@drawable/custom_edt"
+                android:gravity="center"
+                android:textSize="13dp" />
+
+            <EditText
+                android:id="@+id/edt_cn_c"
+                android:layout_width="0dp"
+                android:layout_height="match_parent"
+                android:layout_weight="1"
+                android:background="@drawable/custom_edt"
+                android:gravity="center"
+                android:textSize="13dp" />
+
+            <EditText
+                android:id="@+id/edt_cn_t"
+                android:layout_width="0dp"
+                android:layout_height="match_parent"
+                android:layout_weight="1"
+                android:background="@drawable/custom_edt"
+                android:gravity="center"
+                android:textSize="13dp" />
+
+        </TableRow>
+
+    </TableLayout>
+
+</LinearLayout>

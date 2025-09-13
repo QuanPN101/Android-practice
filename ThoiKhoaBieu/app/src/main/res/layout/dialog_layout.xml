@@ -1,0 +1,107 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.cardview.widget.CardView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:id="@+id/layout_item"
+    app:cardBackgroundColor="#FFFFFF"
+    android:background="@drawable/custom_dialog"
+    android:layout_marginTop="90dp"
+    app:cardCornerRadius="10dp"
+    android:orientation="vertical">
+
+    <RelativeLayout
+        android:layout_margin="10dp"
+        android:id="@+id/luu_tkb"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_weight="1"
+        android:orientation="horizontal"
+        android:background="@drawable/custom_list_func"
+        android:padding="5dp">
+        <TextView
+            android:layout_width="30dp"
+            android:layout_height="30dp"
+            android:background="@drawable/save_vector"/>
+        <TextView
+            android:textColor="#000000"
+            android:textStyle="bold"
+            android:layout_width="match_parent"
+            android:layout_marginLeft="45dp"
+            android:layout_height="wrap_content"
+            android:text="Lưu thời khóa biểu."
+            android:textSize="20dp"/>
+    </RelativeLayout>
+    <RelativeLayout
+        android:id="@+id/update_tkb"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="60dp"
+        android:layout_marginRight="10dp"
+        android:layout_marginLeft="10dp"
+        android:orientation="horizontal"
+        android:background="@drawable/custom_list_func"
+        android:padding="5dp">
+        <TextView
+            android:layout_width="30dp"
+            android:layout_height="30dp"
+            android:background="@drawable/update_vector"/>
+        <TextView
+            android:textColor="#000000"
+            android:textStyle="bold"
+            android:layout_width="match_parent"
+            android:layout_marginLeft="45dp"
+            android:layout_height="wrap_content"
+            android:text="Cập nhật thời khóa biểu."
+            android:textSize="20dp"/>
+    </RelativeLayout>
+
+    <RelativeLayout
+        android:id="@+id/xem_list_tkb"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="110dp"
+        android:layout_marginRight="10dp"
+        android:layout_marginLeft="10dp"
+        android:orientation="horizontal"
+        android:background="@drawable/custom_list_func"
+        android:padding="5dp">
+        <TextView
+            android:layout_width="30dp"
+            android:layout_height="30dp"
+            android:background="@drawable/list_vector"/>
+        <TextView
+            android:textColor="#000000"
+            android:textStyle="bold"
+            android:layout_width="match_parent"
+            android:layout_marginLeft="45dp"
+            android:layout_height="wrap_content"
+            android:text="Xem danh sách."
+            android:textSize="20dp"/>
+    </RelativeLayout>
+
+    <RelativeLayout
+        android:id="@+id/close_dialog"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="160dp"
+        android:layout_marginRight="10dp"
+        android:layout_marginLeft="10dp"
+        android:orientation="horizontal"
+        android:background="@drawable/custom_list_func"
+        android:padding="5dp">
+        <TextView
+            android:layout_width="30dp"
+            android:layout_height="30dp"
+            android:background="@drawable/back_vector"/>
+        <TextView
+            android:textColor="#241E1E"
+            android:layout_width="match_parent"
+            android:layout_marginLeft="45dp"
+            android:layout_height="wrap_content"
+            android:text="Đóng!"
+            android:textSize="20dp"/>
+    </RelativeLayout>
+
+
+</androidx.cardview.widget.CardView>

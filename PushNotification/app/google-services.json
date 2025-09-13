@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "182405697586",
+    "project_id": "push-notification-f06f4",
+    "storage_bucket": "push-notification-f06f4.appspot.com"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:182405697586:android:87dca7d043cb781c4bac2b",
+        "android_client_info": {
+          "package_name": "com.example.pushnotification"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBIG228ZK1YRzC9dbEALrLMc_lGT2Qm-MA"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
